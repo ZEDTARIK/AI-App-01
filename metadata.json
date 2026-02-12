@@ -1,0 +1,5 @@
+{
+  "name": "Nexus User Management",
+  "description": "A high-performance React-based User CRUD application featuring in-memory database management, real-time search, and a modern design system.",
+  "requestFramePermissions": []
+}
